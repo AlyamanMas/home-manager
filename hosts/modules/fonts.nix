@@ -21,7 +21,7 @@
       material-symbols
       noto-fonts-cjk-sans
       noto-fonts
-      vazir-fonts
+      vazirmatn
       adwaita-fonts
       amiri
       nunito
