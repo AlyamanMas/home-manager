@@ -46,6 +46,7 @@
       "org.kde.kdenlive"
       "us.zoom.Zoom"
       "org.localsend.localsend_app"
+      "org.blender.Blender"
     ];
 
     # NOTE: apparently, next versions of flatpak-nix will switch `overrides` to `overrides.settings`,
