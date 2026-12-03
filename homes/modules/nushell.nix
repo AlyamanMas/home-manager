@@ -46,6 +46,7 @@ in
       completions.algorithm = "fuzzy";
       show_banner = false;
     };
+    loadSessionVariables = true;
   };
   programs.command-not-found.enable = true;
   programs.nix-your-shell = {
@@ -58,6 +59,7 @@ in
     enableFishIntegration = false;
   };
   home.shell.enableNushellIntegration = true;
+  # TODO: move to separate file
   programs.oh-my-posh = {
     enable = true;
     enableNushellIntegration = true;

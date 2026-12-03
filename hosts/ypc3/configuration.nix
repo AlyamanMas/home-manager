@@ -1,6 +1,5 @@
 {
   pkgs,
-  pkgsUnstable,
   ...
 }:
 
@@ -48,6 +47,8 @@
     # ../modules/llama-cpp.nix
     ../modules/no-bluetooth-specialisation.nix
     ../modules/steam.nix
+    # ../modules/winapps.nix
+    ../modules/openplan.nix
 
     ../../secrets
   ];
