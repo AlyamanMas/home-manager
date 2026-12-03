@@ -18,7 +18,7 @@
     # }}}
 
     # extra {{{
-    "git-aliases.nu" = {
+    "git-aliases-nu" = {
       url = "github:KamilKleina/git-aliases.nu";
       flake = false;
     };
