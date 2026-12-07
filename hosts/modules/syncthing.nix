@@ -34,6 +34,10 @@ in
   users.users.syncthing.extraGroups = [
     "users"
   ];
+  # the syncthing user's home is its dataDir (/var/lib/syncthing) with `createHome = true`, so on every
+  # activation (nixos-rebuild switch) NixOS chmods it to `homeMode` (default "700"), locking out group
+  # members until syncthing restarts and systemd re-applies StateDirectoryMode. keep both in agreement.
+  users.users.syncthing.homeMode = "770";
   # add so nginx can access the unix socket of the gui
   users.users.nginx.extraGroups = [ cfg.group ];
 
