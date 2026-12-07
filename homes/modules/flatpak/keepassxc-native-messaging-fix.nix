@@ -21,8 +21,11 @@ in
       "app.zen_browser.zen".Context = {
         filesystems = [
           "${keepassxcProxyPkg}:ro"
-          # the keepassxc socket; new format (first), and old format (latter)
-          "xdg-run/app/org.keepassxc.KeePassXC/org.keepassxc.KeePassXC.BrowserServer"
+          # the keepassxc socket; new format (first), and old format (latter).
+          # Expose the *directory* (created if missing) rather than the socket file itself:
+          # flatpak only bind-mounts paths that exist when the sandbox starts, so binding the
+          # socket directly breaks when zen is launched before keepassxc (or keepassxc restarts).
+          "xdg-run/app/org.keepassxc.KeePassXC:create"
           "xdg-run/kpxc_server"
 
           # for some reason, even when running inside flatpak, zen still tries to access `/home/<user>/.mozilla` for native messaging
