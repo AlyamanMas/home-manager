@@ -117,6 +117,7 @@ let
     poppler-utils
     pandoc
     texliveFull
+    exiftool
     # }}}
     # games {{{
     lsfg-vk
